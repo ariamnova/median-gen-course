@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    1.8676,
+    1.9216,
+    1.931,
+    2.0248,
+    1.95,
+    1.8249,
+    1.9273,
+    2.1013,
+    1.8173,
+    1.8927
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A storybook illustration of a magical christmas tree in a dark wood glowing on snow under a starry night sky, a lot of presents around, bright stars and Santa Clause, warm colors, no people, no text",
+    "seed": 9,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 416276,
+      "sha256": "9ba23874242cbee3770002ff2086584352f34bd5b05570cdd9b434cfd4c16dfa"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 430740,
+      "sha256": "8cf78b789181b01626fef74a0a745139e8af02ed1905bb0b81d3f8c46014e051"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 440646,
+      "sha256": "1c4152e6d9f8c38d7db224a61394c12148a9b68457c0bf86dae4c02a427c0f5b"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 444176,
+      "sha256": "9af4fe0318d32116df27706dabbab0e4799d922d1d93bd2938cef8ecba43ccde"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 468274,
+      "sha256": "8632f61c92961fada8b971d11432e743b2d4a5173e6f223ee7373dbafa0c6243"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 444053,
+      "sha256": "fcb4123a6e51746f4fd5134048c925a1bda882c5e54f1c8302b61cc77734cd66"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 413428,
+      "sha256": "cb2a43a2f0b3ee71e174b2f6eb6b69862a51a805c7c9d18e71f013262f8e9fee"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 447991,
+      "sha256": "cad49020a16fc67f68ab64af23a79b95882d2e3154819c7a9019383bf06a320b"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 443335,
+      "sha256": "d1aec800d1b9cf7c60b944e1913e22e0246f78c3da96de14e9412f36047fdb2b"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 449815,
+      "sha256": "d4450dc465cfa2bf4a3e2f735dbc3bd5d13355fc752d5fbd0d709ae937d3feef"
+    }
+  ],
+  "status": "completed"
+}
